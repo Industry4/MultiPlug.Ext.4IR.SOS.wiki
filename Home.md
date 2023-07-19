@@ -16,7 +16,7 @@
 
 ![image](https://github.com/Industry4/MultiPlug.Ext.4IR.SOS/assets/14904422/fe26aeef-ec4d-4182-8810-c965ceea55fb)
 
-7. The on restart, navigate to **/settings/extensions/**
+7. After the on system restart, navigate to **/settings/extensions/**
 
 8. Check the Enable next to MultiPlug.Ext.4IR.SOS
 
