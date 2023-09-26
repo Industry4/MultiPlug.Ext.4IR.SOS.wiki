@@ -28,11 +28,15 @@
 
 10. Navigate to **/extensions/multiplug.ext.4ir.sos/**
 
-11. Click **Download SOS Zip**
+11. Click **New** to create a new snapshot
 
-![image](https://github.com/Industry4/MultiPlug.Ext.4IR.SOS/assets/14904422/acf843ca-546b-49d8-aed5-b200a45d9842)
+![image](https://github.com/Industry4/MultiPlug.Ext.4IR.SOS/assets/14904422/108f9913-ec13-411f-bb96-a3cf758fb1e4)
 
-12. A Zip file will then be downloaded, email this to Customer Support.
+12. All logs will be displayed, click the hyperlink to download.
+
+![image](https://github.com/Industry4/MultiPlug.Ext.4IR.SOS/assets/14904422/3c6ba955-8b4c-4224-93c0-3d30b4a959aa)
+
+13. A Zip file will then be downloaded, email this to Customer Support.
 
 
 
